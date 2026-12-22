@@ -1,0 +1,12 @@
+#divcont {
+    background-color: darkolivegreen;
+}
+#nombre {
+    height: 90%;
+    width: 90%;
+    display: grid;
+    text-align: center;
+    font-size: x-large;
+    font-weight: bold;
+    align-items: center;
+}

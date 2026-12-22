@@ -1,0 +1,48 @@
+#divcont {
+    background-color: cornflowerblue;
+}
+#partes {
+    height: 90%;
+    width: 90%;
+    border: 1px solid black;
+    text-align: center;
+    font-weight: bold;
+    font-size: larger;
+}
+header, footer  {
+    height: 25%;
+    border: 1px solid black;
+    justify-items: center;
+    padding-top: 20px;
+}
+nav, main, aside {
+    height: 50%;
+    float: left;
+    border: 1px solid black;
+    justify-items: center;
+    padding-top: 20px;
+}
+nav, aside {
+    width: 25%;
+}
+main {
+    width: 50%;
+}
+footer{
+    clear: both;
+}
+header:hover {
+    background-color: chartreuse;
+}
+nav:hover{
+    background-color: aqua;
+}
+main:hover{
+    background-color: darkgoldenrod;
+}
+aside:hover{
+    background-color:hotpink;
+}
+footer:hover {
+    background-color: indigo;
+}

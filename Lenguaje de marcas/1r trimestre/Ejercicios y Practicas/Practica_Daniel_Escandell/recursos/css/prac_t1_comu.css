@@ -1,0 +1,61 @@
+*{
+    box-sizing: border-box;
+    background-color: lightgray;
+}
+#divpadre {
+    display: grid;
+    grid-template-columns: 10% 85%;
+    grid-template-rows: 90vh;
+}
+#divlinks {
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: 100px 100px 100px 100px;
+    justify-items: end;
+}
+.contenedor{
+    padding: 5px;
+}
+a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding: 5px;
+}
+a:hover {
+    position: relative;
+    top: 5px;
+}
+a:active {
+    color: white;
+    font-weight: bolder;
+}
+#link1 {
+    background-color: cornflowerblue;
+}
+#link1 a{
+    background-color: cornflowerblue;
+}
+#link2 {
+    background-color: chocolate;
+}
+#link2 a{
+    background-color: chocolate;
+}
+#link3 {
+    background-color: crimson;
+}
+#link3 a{
+    background-color: crimson;
+}
+#link4 {
+    background-color: darkolivegreen;
+}
+#link4 a{
+    background-color: darkolivegreen;
+}
+#divcont {
+    display: grid;
+    justify-items: center;
+    align-items: center;
+}
